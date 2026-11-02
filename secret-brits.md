@@ -23,7 +23,7 @@ International actors it'd be easy to assume are American.
 | Dichen Lachman | *Severance* | [Kathmandu, Nepal](https://www.assignmentx.com/2014/exclusive-interview-dichen-lachman-on-lust-for-love-pt-1/) (raised in Australia) |
 | Toni Collette | *Muriel's Wedding* | [Sydney, New South Wales, Australia](https://www.biography.com/actors/toni-collette) |
 | David Harewood | *Homeland* | [Small Heath, Birmingham, England](https://www.theguardian.com/lifeandstyle/audio/2024/jul/09/s7-ep5-david-harewood-actor) |
-| Blake Ritson | *The Gilded Age* | [London, England](https://www.tvinsider.com/people/blake-ritson/) |
+| Blake Ritson | Oscar van Rhijn — *The Gilded Age* | [London, England](https://www.tvinsider.com/people/blake-ritson/) |
 | Jessie Buckley | *Fargo* (Season 4) | [Killarney, County Kerry, Ireland](https://the-talks.com/interview/jessie-buckley/) |
 | Gerran Howell | *The Pitt* | [Barry, Wales, UK](https://www.broradio.fm/news/local/barry-born-actor-nominated-for-emmy-award-for-role-in-hit-us-drama/) |
 | Aaron Pierre | *Lanterns* | [London, England](https://www.standard.co.uk/culture/tvfilm/aaron-pierre-the-underground-railroad-interview-b933830.html) |
