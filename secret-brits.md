@@ -6,30 +6,30 @@ International actors it'd be easy to assume are American.
 
 | Actor | I know from | Birthplace |
 | :--- | :--- | :--- |
-| Idris Elba | *The Wire* | [Hackney, London, England](https://www.theguardian.com/culture/2010/apr/27/idris-elba-thor-race-debate) |
-| Matthew Macfadyen | *Succession* | [Great Yarmouth, Norfolk, England](https://www.theguardian.com/tv-and-radio/2023/may/30/a-revelation-succession-matthew-macfadyen-has-been-a-consummate-shapeshifter) |
-| Sarah Snook | *Predestination* | [Adelaide, Australia](https://www.portrait.gov.au/thepeoplesportrait/announcement.php) |
-| Rose Byrne | *Bridesmaids* | [Balmain, New South Wales, Australia](https://www.ebsco.com/research-starters/biography/rose-byrne) |
-| Hugh Laurie | *House* | [Oxford, England](https://www.hachette.co.uk/contributor/hugh-laurie/) |
-| Daniel Kaluuya | *Get Out* | [London, England](https://www.wmagazine.com/story/oscars-nominations-2018-daniel-kaluuya-get-out-best-actor-interview) |
-| Barry Keoghan | *Dunkirk* | [Summerhill, Dublin, Ireland](https://www.ifta.ie/academy_members/mp/barry_keoghan.html) |
-| Michael Dorman | *Patriot* | [Auckland, New Zealand](https://www.showtimes.com/celebrity/michael-dorman-33321/biography/) |
-| Rufus Sewell | *The Diplomat* | [Twickenham, London, England](https://www.televisionacademy.com/bios/rufus-sewell)[^sewell-birthplace] |
-| Ella Purnell | *Fallout* | [Whitechapel, London, England](https://www.standard.co.uk/culture/tvfilm/ella-purnell-sweetpea-fallout-sky-interview-b1187297.html) |
-| Karl Urban | *The Boys* | [Wellington, New Zealand](https://ondemand.nzfilm.co.nz/page/karl-urban/) |
-| Antony Starr | *The Boys* | [Wellington, New Zealand](https://www.televisionacademy.com/bios/antony-starr)[^starr-birthplace] |
-| Hugh Dancy | *Homeland* | [Stoke-on-Trent, England](https://www.ibdb.com/broadway-cast-staff/hugh-dancy-454929) |
-| Andrew Lincoln | *The Walking Dead* | [London, England](https://www.theguardian.com/lifeandstyle/2014/sep/26/andrew-lincoln-my-family-values) |
-| Dichen Lachman | *Severance* | [Kathmandu, Nepal](https://www.assignmentx.com/2014/exclusive-interview-dichen-lachman-on-lust-for-love-pt-1/) (raised in Australia) |
-| Toni Collette | *Muriel's Wedding* | [Sydney, New South Wales, Australia](https://www.biography.com/actors/toni-collette) |
-| David Harewood | *Homeland* | [Small Heath, Birmingham, England](https://www.theguardian.com/lifeandstyle/audio/2024/jul/09/s7-ep5-david-harewood-actor) |
+| Idris Elba | Stringer Bell — *The Wire* | [Hackney, London, England](https://www.theguardian.com/culture/2010/apr/27/idris-elba-thor-race-debate) |
+| Matthew Macfadyen | Tom Wambsgans — *Succession* | [Great Yarmouth, Norfolk, England](https://www.theguardian.com/tv-and-radio/2023/may/30/a-revelation-succession-matthew-macfadyen-has-been-a-consummate-shapeshifter) |
+| Sarah Snook | Jane / John (the Unmarried Mother) — *Predestination* | [Adelaide, Australia](https://www.portrait.gov.au/thepeoplesportrait/announcement.php) |
+| Rose Byrne | Helen Harris III — *Bridesmaids* | [Balmain, New South Wales, Australia](https://www.ebsco.com/research-starters/biography/rose-byrne) |
+| Hugh Laurie | Dr. Gregory House — *House* | [Oxford, England](https://www.hachette.co.uk/contributor/hugh-laurie/) |
+| Daniel Kaluuya | Chris Washington — *Get Out* | [London, England](https://www.wmagazine.com/story/oscars-nominations-2018-daniel-kaluuya-get-out-best-actor-interview) |
+| Barry Keoghan | George — *Dunkirk* | [Summerhill, Dublin, Ireland](https://www.ifta.ie/academy_members/mp/barry_keoghan.html) |
+| Michael Dorman | John Tavner (John Lakeman) — *Patriot* | [Auckland, New Zealand](https://www.showtimes.com/celebrity/michael-dorman-33321/biography/) |
+| Rufus Sewell | Hal Wyler — *The Diplomat* | [Twickenham, London, England](https://www.televisionacademy.com/bios/rufus-sewell)[^sewell-birthplace] |
+| Ella Purnell | Lucy MacLean — *Fallout* | [Whitechapel, London, England](https://www.standard.co.uk/culture/tvfilm/ella-purnell-sweetpea-fallout-sky-interview-b1187297.html) |
+| Karl Urban | Billy Butcher — *The Boys* | [Wellington, New Zealand](https://ondemand.nzfilm.co.nz/page/karl-urban/) |
+| Antony Starr | Homelander — *The Boys* | [Wellington, New Zealand](https://www.televisionacademy.com/bios/antony-starr)[^starr-birthplace] |
+| Hugh Dancy | John Zabel — *Homeland* | [Stoke-on-Trent, England](https://www.ibdb.com/broadway-cast-staff/hugh-dancy-454929) |
+| Andrew Lincoln | Rick Grimes — *The Walking Dead* | [London, England](https://www.theguardian.com/lifeandstyle/2014/sep/26/andrew-lincoln-my-family-values) |
+| Dichen Lachman | Ms. Casey — *Severance* | [Kathmandu, Nepal](https://www.assignmentx.com/2014/exclusive-interview-dichen-lachman-on-lust-for-love-pt-1/) (raised in Australia) |
+| Toni Collette | Muriel Heslop — *Muriel's Wedding* | [Sydney, New South Wales, Australia](https://www.biography.com/actors/toni-collette) |
+| David Harewood | David Estes — *Homeland* | [Small Heath, Birmingham, England](https://www.theguardian.com/lifeandstyle/audio/2024/jul/09/s7-ep5-david-harewood-actor) |
 | Blake Ritson | Oscar van Rhijn — *The Gilded Age* | [London, England](https://www.tvinsider.com/people/blake-ritson/) |
-| Jessie Buckley | *Fargo* (Season 4) | [Killarney, County Kerry, Ireland](https://the-talks.com/interview/jessie-buckley/) |
-| Gerran Howell | *The Pitt* | [Barry, Wales, UK](https://www.broradio.fm/news/local/barry-born-actor-nominated-for-emmy-award-for-role-in-hit-us-drama/) |
-| Aaron Pierre | *Lanterns* | [London, England](https://www.standard.co.uk/culture/tvfilm/aaron-pierre-the-underground-railroad-interview-b933830.html) |
-| Kate O'Flynn | *Widow's Bay* | [Bury, England](https://www.televisionacademy.com/bios/kate-oflynn) |
-| Rupert Friend | *Homeland* | [Cambridge, England](https://rupertfriendfandotcom.wordpress.com/2017/10/21/the-times-interview-with-rupert-friend/)[^friend-birthplace] |
-| Michael Fassbender[^fassbender-classification] | *Band of Brothers*; *Steve Jobs* | [Heidelberg, Germany](https://www.irishtimes.com/culture/film/life-in-the-fassbender-lane-1.596223) (raised in Killarney, Ireland) |
+| Jessie Buckley | Oraetta Mayflower — *Fargo* (Season 4) | [Killarney, County Kerry, Ireland](https://the-talks.com/interview/jessie-buckley/) |
+| Gerran Howell | Dennis Whitaker — *The Pitt* | [Barry, Wales, UK](https://www.broradio.fm/news/local/barry-born-actor-nominated-for-emmy-award-for-role-in-hit-us-drama/) |
+| Aaron Pierre | John Stewart — *Lanterns* | [London, England](https://www.standard.co.uk/culture/tvfilm/aaron-pierre-the-underground-railroad-interview-b933830.html) |
+| Kate O'Flynn | Patricia Moyer — *Widow's Bay* | [Bury, England](https://www.televisionacademy.com/bios/kate-oflynn) |
+| Rupert Friend | Peter Quinn — *Homeland* | [Cambridge, England](https://rupertfriendfandotcom.wordpress.com/2017/10/21/the-times-interview-with-rupert-friend/)[^friend-birthplace] |
+| Michael Fassbender[^fassbender-classification] | Burton “Pat” Christenson — *Band of Brothers*; Steve Jobs — *Steve Jobs* | [Heidelberg, Germany](https://www.irishtimes.com/culture/film/life-in-the-fassbender-lane-1.596223) (raised in Killarney, Ireland) |
 
 
 ### Fake Secret Brits
