@@ -24,6 +24,7 @@ International actors it'd be easy to assume are American.
 | Toni Collette | Muriel Heslop — *Muriel's Wedding* | [Sydney, New South Wales, Australia](https://www.biography.com/actors/toni-collette) |
 | David Harewood | David Estes — *Homeland* | [Small Heath, Birmingham, England](https://www.theguardian.com/lifeandstyle/audio/2024/jul/09/s7-ep5-david-harewood-actor) |
 | Blake Ritson | Oscar van Rhijn — *The Gilded Age* | [London, England](https://www.tvinsider.com/people/blake-ritson/) |
+| Harry Richardson | Larry Russell — *The Gilded Age* | [Sydney, New South Wales, Australia](https://www.tvinsider.com/people/harry-richardson/) |
 | Jessie Buckley | Oraetta Mayflower — *Fargo* (Season 4) | [Killarney, County Kerry, Ireland](https://the-talks.com/interview/jessie-buckley/) |
 | Gerran Howell | Dennis Whitaker — *The Pitt* | [Barry, Wales, UK](https://www.broradio.fm/news/local/barry-born-actor-nominated-for-emmy-award-for-role-in-hit-us-drama/) |
 | Aaron Pierre | John Stewart — *Lanterns* | [London, England](https://www.standard.co.uk/culture/tvfilm/aaron-pierre-the-underground-railroad-interview-b933830.html) |
