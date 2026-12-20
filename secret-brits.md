@@ -32,6 +32,7 @@ International actors it'd be easy to assume are American.
 | Rupert Friend | Peter Quinn — *Homeland* | [Cambridge, England](https://rupertfriendfandotcom.wordpress.com/2017/10/21/the-times-interview-with-rupert-friend/)[^friend-birthplace] |
 | Michael Fassbender[^fassbender-classification] | Burton “Pat” Christenson — *Band of Brothers*; Steve Jobs — *Steve Jobs* | [Heidelberg, Germany](https://www.irishtimes.com/culture/film/life-in-the-fassbender-lane-1.596223) (raised in Killarney, Ireland) |
 | Anthony Boyle | Arthur Guinness — *House of Guinness* | [Belfast, Northern Ireland](https://www.irishnews.com/entertainment/belfast-star-anthony-boyle-to-play-arthur-guinness-in-new-netflix-series-house-of-guinness-5OLLANCJ55FNDGNHXQ5MFWEXQQ/) |
+| Yvonne Strahovski | Mrs. Waterford — *The Handmaid's Tale* | [Werrington Downs, New South Wales, Australia](https://www.aussietheatre.com.au/blogs/how-we-do-what-we-doyvonne-strahovski-with-marika-aubrey/) |
 
 
 ### Fake Secret Brits
