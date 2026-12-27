@@ -33,6 +33,7 @@ International actors it'd be easy to assume are American.
 | Michael Fassbender[^fassbender-classification] | Burton “Pat” Christenson — *Band of Brothers*; Steve Jobs — *Steve Jobs* | [Heidelberg, Germany](https://www.irishtimes.com/culture/film/life-in-the-fassbender-lane-1.596223) (raised in Killarney, Ireland) |
 | Anthony Boyle | Arthur Guinness — *House of Guinness* | [Belfast, Northern Ireland](https://www.irishnews.com/entertainment/belfast-star-anthony-boyle-to-play-arthur-guinness-in-new-netflix-series-house-of-guinness-5OLLANCJ55FNDGNHXQ5MFWEXQQ/) |
 | Yvonne Strahovski | Mrs. Waterford — *The Handmaid's Tale* | [Werrington Downs, New South Wales, Australia](https://www.aussietheatre.com.au/blogs/how-we-do-what-we-doyvonne-strahovski-with-marika-aubrey/) |
+| Darcy Brown | Vincent Hill — *Who the Hell Is Hamish?* | Unconfirmed (raised in [Melbourne, Australia](https://artsreview.com.au/on-the-couch-with-darcy-brown/)) |
 
 
 ### Fake Secret Brits
